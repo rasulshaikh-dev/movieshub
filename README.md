@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# MoviesHub – Movie & TV Show Discovery Platform
 
-This contains everything you need to run your app locally.
+MoviesHub is a responsive movie and TV show discovery platform built with React.js. Users can explore popular entertainment, search for movies and TV shows, view detailed information, watch available trailers and manage a personal watchlist.
 
-View your app in AI Studio: https://ai.studio/apps/4aa8f5fc-5710-4653-8a9d-666a1378998c
+## Technologies Used
 
-## Run Locally
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript ES6+
+- React.js
+- Vite
 
-**Prerequisites:**  Node.js
+## API Integration
 
+**The Movie Database (TMDB) API**
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+API documentation:
+https://developer.themoviedb.org/docs
+
+## Features
+
+- Responsive homepage
+- Trending and popular movies
+- Top-rated and upcoming movies
+- TV show discovery
+- Movie and TV show search
+- Detailed movie information
+- Movie trailers where available
+- Personal watchlist
+- Login and registration interface
+- User profile selection
+- Loading and error states
+- Responsive navigation
+
+## Developer
+
+**Rasul Shaikh**
+
+GitHub:
+https://github.com/rasulshaikh-dev
