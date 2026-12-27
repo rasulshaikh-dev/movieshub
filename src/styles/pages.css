@@ -1,0 +1,308 @@
+/* Auth pages (Login & Register) */
+.mh-auth-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #090a0d;
+  overflow: hidden;
+}
+
+.mh-auth-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+
+.mh-auth-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(229, 57, 53, 0.16), transparent 55%),
+    linear-gradient(180deg, rgba(12, 13, 16, 0.78) 0%, rgba(12, 13, 16, 0.92) 100%);
+}
+
+.mh-auth-header {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem 0;
+}
+
+.mh-auth-content {
+  position: relative;
+  z-index: 2;
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.mh-auth-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: rgba(20, 22, 27, 0.92);
+  border: 1px solid var(--mh-border-strong);
+  border-radius: var(--mh-radius-lg);
+  padding: 2.25rem 2rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.mh-auth-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.mh-auth-subtitle {
+  color: var(--mh-text-muted);
+  font-size: 0.9375rem;
+  margin-bottom: 1.5rem;
+}
+
+.mh-password-wrap {
+  position: relative;
+}
+
+.mh-password-input {
+  padding-right: 4.5rem;
+}
+
+.mh-password-toggle {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--mh-text-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.25rem 0.45rem;
+  border-radius: 4px;
+}
+
+.mh-password-toggle:hover,
+.mh-password-toggle:focus-visible {
+  color: var(--mh-text);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.mh-auth-switch {
+  text-align: center;
+  color: var(--mh-text-muted);
+  font-size: 0.9rem;
+  margin: 1.35rem 0 0;
+}
+
+.mh-auth-link {
+  color: var(--mh-accent-hover);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mh-auth-link:hover,
+.mh-auth-link:focus-visible {
+  text-decoration: underline;
+}
+
+/* Profiles page */
+.mh-profiles-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(229, 57, 53, 0.14), transparent 50%),
+    var(--mh-bg);
+}
+
+.mh-profiles-body {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem 4rem;
+}
+
+.mh-profiles-title {
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mh-profiles-subtitle {
+  color: var(--mh-text-muted);
+  font-size: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.mh-profile-card {
+  width: 100%;
+  background-color: var(--mh-bg-elevated);
+  border: 1px solid var(--mh-border);
+  border-radius: var(--mh-radius-lg);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  color: var(--mh-text);
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.mh-profile-card:hover,
+.mh-profile-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--mh-accent);
+  background-color: var(--mh-surface);
+}
+
+.mh-profile-avatar-frame {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 1.1rem;
+  border: 2px solid var(--mh-border-strong);
+  background-color: var(--mh-bg);
+  transition: border-color 0.2s ease;
+}
+
+.mh-profile-card:hover .mh-profile-avatar-frame,
+.mh-profile-card:focus-visible .mh-profile-avatar-frame {
+  border-color: var(--mh-accent);
+}
+
+.mh-profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.08);
+  display: block;
+}
+
+.mh-profile-name {
+  font-family: var(--mh-font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.mh-profile-genre {
+  font-size: 0.85rem;
+  color: var(--mh-text-muted);
+  margin: 0;
+}
+
+/* Page Header (Movies, TV, My List, Search) */
+.mh-page-header {
+  padding: 2.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--mh-border);
+  margin-bottom: 2rem;
+}
+
+.mh-page-title {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+.mh-page-subtitle {
+  color: var(--mh-text-muted);
+  font-size: 0.975rem;
+  margin: 0;
+}
+
+/* Details Page */
+.mh-details-hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--mh-border);
+  background-color: #090a0d;
+}
+
+.mh-details-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  opacity: 0.42;
+}
+
+.mh-details-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(12, 13, 16, 0.96) 0%, rgba(12, 13, 16, 0.84) 55%, rgba(12, 13, 16, 0.65) 100%),
+    linear-gradient(180deg, rgba(12, 13, 16, 0.35) 0%, rgba(12, 13, 16, 0.98) 100%);
+}
+
+.mh-details-content {
+  position: relative;
+  z-index: 2;
+  padding: 3rem 0 3.25rem;
+}
+
+.mh-details-poster-frame {
+  border-radius: var(--mh-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--mh-border-strong);
+  aspect-ratio: 2 / 3;
+  background-color: var(--mh-surface);
+}
+
+.mh-details-title {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.mh-details-tagline {
+  font-size: 1rem;
+  color: var(--mh-text-muted);
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.mh-details-overview {
+  font-size: 1.025rem;
+  line-height: 1.65;
+  color: #dcdfe6;
+  max-width: 68ch;
+  margin: 1.25rem 0 1.65rem;
+}
+
+.mh-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--mh-text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: color 0.18s ease;
+}
+
+.mh-back-btn:hover,
+.mh-back-btn:focus-visible {
+  color: #ffffff;
+}
+
+/* Not Found Page */
+.mh-notfound-code {
+  font-family: var(--mh-font-display);
+  font-size: clamp(4.5rem, 10vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--mh-accent);
+  margin-bottom: 0.5rem;
+}

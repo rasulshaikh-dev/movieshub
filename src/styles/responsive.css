@@ -1,0 +1,90 @@
+@media (max-width: 991.98px) {
+  .mh-nav-links,
+  .mh-nav-desktop-actions {
+    display: none;
+  }
+
+  .mh-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .mh-navbar-inner {
+    gap: 1rem;
+  }
+
+  .mh-hero {
+    min-height: 440px;
+  }
+
+  .mh-hero-content {
+    padding: 4.5rem 0 2.75rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --mh-nav-height: 62px;
+  }
+
+  .mh-navbar {
+    min-height: var(--mh-nav-height);
+    padding: 0.45rem 0;
+  }
+
+  .mh-auth-card {
+    padding: 1.75rem 1.35rem;
+  }
+
+  .mh-row-scroll {
+    grid-auto-columns: minmax(145px, 160px);
+    gap: 0.85rem;
+  }
+
+  .mh-row-controls {
+    display: none;
+  }
+
+  .mh-search-form {
+    flex-direction: column;
+  }
+
+  .mh-search-form .mh-btn {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .mh-hero-actions .mh-btn {
+    flex: 1 1 auto;
+    min-height: 44px;
+  }
+
+  .mh-filter-bar {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  .mh-filter-btn {
+    min-height: 40px;
+  }
+
+  .mh-details-poster-frame {
+    max-width: 240px;
+  }
+
+  .mh-state-panel {
+    padding: 2rem 1.25rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .mh-hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(12, 13, 16, 0.45) 0%, rgba(12, 13, 16, 0.82) 55%, rgba(12, 13, 16, 0.98) 100%);
+  }
+
+  .mh-profile-avatar-frame {
+    width: 92px;
+    height: 92px;
+  }
+}
